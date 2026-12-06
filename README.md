@@ -26,7 +26,3 @@ Da Nang, Viet Nam · [LinkedIn](https://www.linkedin.com/in/%C4%91%E1%BB%A9c-qua
 - **Testing & CI:** Go `httptest`, JUnit, GitHub Actions
 - **AI/ML:** ONNX Runtime, ResNet-50 transfer learning, model versioning
 - **AI-assisted development:** Claude Code, Codex, GitHub Copilot
-
-#### Languages
-
-English (IELTS 6.0) · Japanese (JLPT N3 level)
