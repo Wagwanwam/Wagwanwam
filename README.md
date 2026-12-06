@@ -21,6 +21,8 @@ Da Nang, Viet Nam · [LinkedIn](https://www.linkedin.com/in/%C4%91%E1%BB%A9c-qua
 
 #### Skills
 
+<img src="https://skillicons.dev/icons?i=cs,dotnet,python,kotlin,mysql,go,git,githubactions,androidstudio,php,js,java" alt="C#, .NET, Python, Kotlin, MySQL, Go, Git, GitHub Actions, Android Studio, PHP, JavaScript, Java" />
+
 - **Languages:** C#, Python, Kotlin, SQL · also used Go, Java, PHP, JavaScript
 - **Backend:** ASP.NET Core Web API, EF Core, Gin, MySQL, REST API design, OpenAPI
 - **Testing & CI:** Go `httptest`, JUnit, GitHub Actions
