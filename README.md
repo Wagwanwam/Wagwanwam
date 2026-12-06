@@ -3,8 +3,6 @@
 Third-year IT student at the University of Science and Technology – The University of Danang,
 focused on backend development with C#/.NET and Python.
 
-Logged in to code, logged out to meet people :D<br>
-Coding, guitar, travel ⌨️ 🎸 ✈️
 
 <img src="https://skillicons.dev/icons?i=cs,dotnet,python,go,kotlin,java,php,js,html,css,c,cpp,mysql,git,githubactions&perline=15" alt="C#, .NET, Python, Go, Kotlin, Java, PHP, JavaScript, HTML, CSS, C, C++, MySQL, Git, GitHub Actions" />
 
